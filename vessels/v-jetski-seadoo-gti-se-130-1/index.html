@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://frontier-lake-rentals-api.westongriffin.workers.dev; base-uri 'self'; form-action 'self'" />
+    <link rel="preload" as="image" type="image/avif" href="/photos/vessels/v-jetski-seadoo-gti-se-130-1-1-480.avif" imagesrcset="/photos/vessels/v-jetski-seadoo-gti-se-130-1-1-480.avif 480w, /photos/vessels/v-jetski-seadoo-gti-se-130-1-1-960.avif 960w, /photos/vessels/v-jetski-seadoo-gti-se-130-1-1-1440.avif 1440w" imagesizes="(min-width: 1180px) 720px, (min-width: 900px) 60vw, calc(100vw - 32px)" fetchpriority="high" />
     <meta name="theme-color" content="#026B9E" />
     <meta name="description" content="Frontier Lake Rentals: modular pontoon boat rentals. Established 2023 as a DBA of Frontier Consulting, LLC." />
     <title>Frontier Lake Rentals</title>
@@ -12,8 +13,9 @@
     <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
     <script type="module" crossorigin src="/assets/app.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/index.css">
-    <link rel="preload" as="image" type="image/webp" href="/photos/vessels/v-jetski-seadoo-gti-se-130-1-1-720.webp" imagesrcset="/photos/vessels/v-jetski-seadoo-gti-se-130-1-1-320.webp 320w, /photos/vessels/v-jetski-seadoo-gti-se-130-1-1-480.webp 480w, /photos/vessels/v-jetski-seadoo-gti-se-130-1-1-720.webp 720w, /photos/vessels/v-jetski-seadoo-gti-se-130-1-1-960.webp 960w, /photos/vessels/v-jetski-seadoo-gti-se-130-1-1-1440.webp 1440w" imagesizes="(min-width: 1120px) 650px, (min-width: 900px) 58vw, calc(100vw - 32px)" fetchpriority="high" />
-    </head>
+    <link rel="modulepreload" crossorigin href="/assets/BookingFlowPage.js">
+  <link rel="modulepreload" crossorigin href="/assets/PolicyContent.js">
+  </head>
   <body data-booking-route="">
     <div id="root"></div>
   </body>
